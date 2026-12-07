@@ -15,4 +15,4 @@ Send a contract (PDF, Word, scan or photo) and get a risk report in Uzbek, Russi
 
 **Interests:** legal tech · contract automation · AI for emerging markets
 
-📫 [Telegram bot](https://t.me/myailawyerbot)
+📫 [Telegram bot](https://t.me/myailawyerbot) · [LinkedIn](https://www.linkedin.com/in/khulkarbek-abdullaev)
